@@ -16,6 +16,8 @@ def main():
                 show_coins()
             case '2':
                 add_coin()
+            case '3':
+                pass
 
 
 if __name__ == '__main__':
