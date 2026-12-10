@@ -1,5 +1,5 @@
 from _data_.coins import coins
-from stc.coins_operations import show_coins
+from stc.coins_operations import show_coins ,add_coin
 
 
 def main():
@@ -14,6 +14,8 @@ def main():
         match user:
             case '1':
                 show_coins()
+            case '2':
+                add_coin()
 
 
 if __name__ == '__main__':
